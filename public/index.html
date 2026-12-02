@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gaming Adda | Online Open Chess Championship</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top"><div class="brand">♟ GAMING <span>ADDA</span></div><a href="#register">Register · ₹100</a></header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">GAMING ADDA PRESENTS</p>
+      <h1>ONLINE OPEN<br><em>CHESS CHAMPIONSHIP</em></h1>
+      <p class="sub">One board. One opponent. One champion.</p>
+      <div class="facts"><span>♟ 500+ PLAYERS</span><span>⚔ KNOCKOUT</span><span>⏱ 15+10</span><span>🏆 CASH PRIZES</span></div>
+      <a class="cta" href="#register">REGISTER NOW — ₹100</a>
+    </section>
+
+    <section class="section">
+      <h2>Tournament at a glance</h2>
+      <div class="cards">
+        <article><b>Format</b><strong>Knockout</strong><small>Single-elimination bracket, with byes if needed.</small></article>
+        <article><b>Time control</b><strong>15 + 10</strong><small>15 minutes per player, 10-second increment.</small></article>
+        <article><b>Entry fee</b><strong>₹100</strong><small>Registration is subject to payment verification.</small></article>
+      </div>
+    </section>
+
+    <section class="section" id="register">
+      <h2>Player registration</h2>
+      <p class="muted">Submit your details to receive a provisional Gaming Adda player ID.</p>
+      <form id="registration">
+        <label>Full name<input name="name" required maxlength="80" placeholder="Your full name"></label>
+        <label>Email address<input name="email" type="email" required placeholder="you@example.com"></label>
+        <label>Mobile number<input name="phone" required maxlength="20" placeholder="Contact number"></label>
+        <label>Chess username (optional)<input name="lichessOrChessId" placeholder="Your chess platform username"></label>
+        <button class="cta" type="submit">Submit registration</button>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+
+    <section class="section">
+      <h2>Knockout journey</h2>
+      <div class="rounds"><span>Round of 512</span><span>256</span><span>128</span><span>64</span><span>32</span><span>16</span><span>Quarterfinal</span><span>Semifinal</span><span>Grand Final</span></div>
+      <p class="muted">Final round structure will be generated from the confirmed number of eligible and paid players.</p>
+    </section>
+  </main>
+  <footer>© Gaming Adda · Online Open Chess Championship</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
